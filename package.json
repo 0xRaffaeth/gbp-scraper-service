@@ -1,0 +1,18 @@
+{
+  "name": "gbp-scraper-service",
+  "version": "1.0.0",
+  "description": "Google Business Profile scraper API for Coolify/n8n",
+  "main": "src/api/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/api/server.js",
+    "dev": "NODE_ENV=development node src/api/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "puppeteer": "^23.7.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
